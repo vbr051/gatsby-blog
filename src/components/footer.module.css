@@ -20,7 +20,7 @@
   
   .icon {
     margin: 0 10px;
-    color: #333; /* Default icon color */
+    color: var(--icon-color, #888); /* Light gray when inactive */
     font-size: 24px; /* Adjust size as needed */
     transition: color 0.3s ease, transform 0.3s ease;
   }

@@ -44,7 +44,7 @@
   }
   
   .post-card-content h2 a {
-    color: #003366;
+    color: var(--text-color);
     text-decoration: none;
     margin-top: 0;
     margin-bottom: 0.5rem;
@@ -56,15 +56,15 @@
   
   .post-date {
     margin-top: 0; /* Pushes to bottom */
-    color: #666;
+    color: var(--body-text-color, #d0d0d0);
   }
   
   .excerpt {
     font-size: 1em;
-    color: #333;
+    color: var(--body-text-color, #d0d0d0);
     flex-grow: 0;
     margin-bottom: 0.5em;
-    height: calc(4 * 1.4rem); /* Adjust line-height as needed */
+    height: calc(3 * 1.4rem);
     overflow: hidden;
     text-overflow: ellipsis;
   }

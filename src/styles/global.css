@@ -1,23 +1,77 @@
-html, body {
-    height: 100%;
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-  }
-  
-  body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    margin: 0;
-    background-color: #F5F5F5;
-  }
-  
-  main {
-    flex-grow: 1;
-  }
+/* Theme variables */
+:root[data-theme="light"] {
+  --bg-color: #F5F5F5;
+  --text-color: #333;
+  --hover-color: #e8e8e8;
+  --accent-color: #003366;
+  --header-bg: #f0f0f0;
+  --footer-bg: #f0f0f0;
+  --link-color: #003366;
+  --link-hover-color: #FF6B6B;
+  --container-bg: #F5F5F5;
+  --body-text-color: #333;
+  --icon-color: #666;
+}
 
-  section {
-    padding: 10px;
-  }
+:root[data-theme="dark"] {
+  --bg-color: #2d2d2d;  /* Lighter gray background */
+  --text-color: #FF6B6B;
+  --hover-color: #3d3d3d;
+  --accent-color: #003366;
+  --header-bg: #363636;  /* Slightly lighter than bg-color */
+  --footer-bg: #363636;  /* Matching header */
+  --link-color: #FF6B6B;
+  --link-hover-color: #003366;
+  --container-bg: #2d2d2d;
+  --body-text-color: #d0d0d0;
+  --icon-color: #888;
+}
+
+/* Base styles */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--bg-color);
+}
+
+main {
+  flex-grow: 1;
+  background-color: var(--bg-color);
+  transition: background-color 0.3s ease;
+}
+
+.container {
+  background-color: var(--container-bg);
+}
+
+/* Update link colors */
+a {
+  color: var(--link-color);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--link-hover-color);
+}
+
+/* Ensure smooth transitions */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+section {
+  padding: 10px;
+}
   
